@@ -3,7 +3,7 @@ import { ref, computed } from 'vue'
 
 const questions = ref([
   {
-	question: 'Primeira mulher presidente da APA, criou a psicologia so self. Pesquisou memória e associação. Pesquisou memória e associações. - Foi impedida de receber doutorado em Harvard',
+	question: 'Primeira mulher presidente da APA, criou a psicologia do self. Pesquisou memória e associação. Pesquisou memória e associações. - Foi impedida de receber doutorado em Harvard',
 	answer: 1,
 	options: [
 		'Karen Horney',
@@ -13,7 +13,7 @@ const questions = ref([
 	selected: null
   },
   {
-	question: 'Quem eu sou? - Primeira mulher doutora empsicologia nos EUA. - Estudei comportamento animal. - Escrevi *The Animal Mind*. - Trabalhei no funcionalismo e no behaviorismo comparativo',
+	question: 'Quem eu sou? - Primeira mulher doutora em psicologia nos EUA. - Estudei comportamento animal. - Escrevi *The Animal Mind*. - Trabalhei no funcionalismo e no behaviorismo comparativo',
 	answer: 1,
 	options: [
 		'Christine Ladd-Franklin',
@@ -30,7 +30,7 @@ const questions = ref([
 
   
   {
-	question: 'Quem eu sou? - Defendi a capacidade intelectual dasmulheres. - Pesquisei superdotação. - Refutei o mito de que o ciclo menstrual afeta inteligência. - Atuei na psicologia educacional',
+	question: 'Quem eu sou? - Defendi a capacidade intelectual das mulheres. - Pesquisei superdotação. - Refutei o mito de que o ciclo menstrual afeta inteligência. - Atuei na psicologia educacional',
 	answer: 2,
 	options: [
 		'Mary Whiton Calkins',
@@ -90,7 +90,7 @@ const questions = ref([
 	selected: null
   },
   {
-	question: 'Quem eu sou? - Behaviorista radical. - Criei a caixade condicionamento. - Estudei reforço positivo e negativo. - Escrevi *Walden Two*',
+	question: 'Quem eu sou? - Behaviorista radical. - Criei a caixa de condicionamento. - Estudei reforço positivo e negativo. - Escrevi *Walden Two*',
 	answer: 0,
 	options: [
 		'B. F. Skinner',
@@ -110,7 +110,7 @@ const questions = ref([
 	selected: null
   },
   {
-	question: 'Quem eu sou? - Rompi com Freud. - Criei apsicologia analítica. - Conceitos: inconsciente coletivo, arquétipos. - Tipos psicológicos(introvertido/extrovertido).',
+	question: 'Quem eu sou? - Rompi com Freud. - Criei a psicologia analítica. - Conceitos: inconsciente coletivo, arquétipos. - Tipos psicológicos(introvertido/extrovertido).',
 	answer: 0,
 	options: [
 		'Carl Jung',
@@ -137,7 +137,7 @@ const questions = ref([
 	],
 	selected: null
   },{
-	question: 'Quem eu sou? - Behaviorista radical. - Criei a caixade condicionamento. - Estudei reforço positivo e negativo. - Escrevi *Walden Two*',
+	question: 'Quem eu sou? - Behaviorista radical. - Criei a caixa de condicionamento. - Estudei reforço positivo e negativo. - Escrevi *Walden Two*',
 	answer: 0,
 	options: [
 		'B. F. Skinner',
@@ -146,7 +146,7 @@ const questions = ref([
 	],
 	selected: null
   },{
-	question: 'Quem eu sou? - Psicólogo russo. - Estudei aimportância da cultura e da linguagem. - Conceito de Zona de Desenvolvimento Proximal. - Valorizei a interação social no aprendizado',
+	question: 'Quem eu sou? - Psicólogo russo. - Estudei a importância da cultura e da linguagem. - Conceito de Zona de Desenvolvimento Proximal. - Valorizei a interação social no aprendizado',
 	answer: 0,
 	options: [
 		'Lev Vygotsky',
@@ -163,7 +163,7 @@ const questions = ref([
 
   
   {
-	question: 'Quem eu sou? - Matemática e psicóloga. - Crieiteoria da visão das cores. - Lutei contra a exclusão feminina na ciência. - Meu doutorado só foi reconhecido anos depois',
+	question: 'Quem eu sou? - Matemática e psicóloga. - Criei teoria da visão das cores. - Lutei contra a exclusão feminina na ciência. - Meu doutorado só foi reconhecido anos depois',
 	answer: 0,
 	options: [
 		'Christine Ladd-Franklin',
